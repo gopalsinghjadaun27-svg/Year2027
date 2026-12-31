@@ -1,0 +1,6 @@
+{
+  "name": "A Little Midnight Surprise for Nishu",
+  "description": "A magical New Year 2027 midnight countdown and romantic surprise crafted especially for Nishu from New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
